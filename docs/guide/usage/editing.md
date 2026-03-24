@@ -39,6 +39,8 @@ It's possible to add blocks of text to or remove them from the selection.
 
 **Windows & Linux**
 
+Windows Multiple Selection: Hold `Ctrl+Left-click` to add to your selection, or `Ctrl+Left-click-and-drag` to select text in multiple locations.
+
 | Description           | Shortcut                                    |
 | --------------------- | ------------------------------------------- |
 | Select Block          | <Key k="shift" /> + Right Mouse Button      |
